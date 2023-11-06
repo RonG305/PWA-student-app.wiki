@@ -92,5 +92,34 @@ Open your computer Terminal(Command Line) and type this code
 ![Screenshot from 2023-11-06 14-51-15](https://github.com/RonG305/PWA-student-app/assets/106582548/4f13e630-2e6c-466e-8ec2-adb117023650)
 
 
+## Django and Djangorest framework Installation
+
+1. ### Open another terminal and go to Backend directory
+![Screenshot from 2023-11-06 15-07-16](https://github.com/RonG305/PWA-student-app/assets/106582548/2a2206d7-651c-473b-884c-325a23d20b0f)
+
+2. ###  install virtual environment and activate
+For Linux and Mac users
+
+![Screenshot from 2023-11-06 15-12-20](https://github.com/RonG305/PWA-student-app/assets/106582548/9849d39b-3581-42ca-9257-5c20b10380dd)
+
+For windows users
+////
+
+3. ### install Django, djangorestframework , psycopg2-binary and python cors-headers
+
+![Screenshot from 2023-11-06 15-18-56](https://github.com/RonG305/PWA-student-app/assets/106582548/d7243f9a-6ba3-4fa8-92f2-80b5883408b2)
+
+4. ### Ensure you have configured your PostgresQL database well for the app to work
+
+5. ### Now type "python manage.py runserver" and ensure it runs on port 8000
+
+![Screenshot from 2023-11-06 15-21-11](https://github.com/RonG305/PWA-student-app/assets/106582548/a64aa2b1-2e6c-45bd-940c-9210ff789bba)
+
+ 
+
+
+
+
+
     
 
