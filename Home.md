@@ -85,6 +85,7 @@ Open your computer Terminal(Command Line) and type this code
     ]
   }
 }
+```
 
 
 3. ### Now type on the terminal ```( npm run dev ) to run react server
