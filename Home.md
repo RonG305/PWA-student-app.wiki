@@ -16,7 +16,7 @@ Before you get started, ensure that you have the following prerequisites install
 * A code editor (e.g., Visual Studio Code, Atom, sublime Text)
 * Virtual environment installed and activated in your code editor
 
-## Installation
+## React Js Installation
 
 1. ### Clone Repository
 
