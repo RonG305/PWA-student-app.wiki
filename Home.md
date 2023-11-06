@@ -22,4 +22,69 @@ Before you get started, ensure that you have the following prerequisites install
 
 Open your computer Terminal(Command Line) and type this code  
 
-![Screenshot from 2023-11-06 14-29-56](https://github.com/RonG305/PWA-student-app/assets/106582548/f61562d7-cd35-492a-bf68-2dc4c0d1a6b7)
+![Screenshot from 2023-11-06 14-41-49](https://github.com/RonG305/PWA-student-app/assets/106582548/be22950f-48e2-4015-b545-620e663187fa)
+
+2. ### navigate to affamHIS directory , then frontend and then type npm install to install all the dependencies required for Reactjs to work
+
+![Screenshot from 2023-11-06 14-43-24](https://github.com/RonG305/PWA-student-app/assets/106582548/3b4f8652-87d0-44e7-831d-1415a0bb5f3c)
+
+* These are the dependencies for the reactjs 
+
+{
+  "name": "frontend",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@testing-library/jest-dom": "^5.17.0",
+    "@testing-library/react": "^13.4.0",
+    "@testing-library/user-event": "^13.5.0",
+    "bootstrap": "^5.3.2",
+    "mdb-react-ui-kit": "^6.3.0",
+    "react": "^18.2.0",
+    "react-bootstrap": "^2.9.1",
+    "react-dom": "^18.2.0",
+    "react-icons": "^4.11.0",
+    "react-router-dom": "^6.18.0",
+    "react-scripts": "5.0.1",
+    "web-vitals": "^2.1.4",
+    "workbox-background-sync": "^6.6.0",
+    "workbox-broadcast-update": "^6.6.0",
+    "workbox-cacheable-response": "^6.6.0",
+    "workbox-core": "^6.6.0",
+    "workbox-expiration": "^6.6.0",
+    "workbox-google-analytics": "^6.6.0",
+    "workbox-navigation-preload": "^6.6.0",
+    "workbox-precaching": "^6.6.0",
+    "workbox-range-requests": "^6.6.0",
+    "workbox-routing": "^6.6.0",
+    "workbox-strategies": "^6.6.0",
+    "workbox-streams": "^6.6.0"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
+
+    
+
