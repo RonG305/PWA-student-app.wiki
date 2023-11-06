@@ -30,7 +30,7 @@ Open your computer Terminal(Command Line) and type this code
 
 * These are the dependencies for the reactjs 
 
-``{
+```{
   "name": "frontend",
   "version": "0.1.0",
   "private": true,
@@ -85,7 +85,7 @@ Open your computer Terminal(Command Line) and type this code
     ]
   }
 } 
-``
+```
 
 
 3. ### Now type on the terminal ```( npm run dev ) to run react server
