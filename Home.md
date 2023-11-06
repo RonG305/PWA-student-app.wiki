@@ -116,7 +116,10 @@ For windows users
 ![Screenshot from 2023-11-06 15-21-11](https://github.com/RonG305/PWA-student-app/assets/106582548/a64aa2b1-2e6c-45bd-940c-9210ff789bba)
 
  
+## Conclusion
+You have successfully set up and run the React PWA app for the Hospital Information System. For further details or customization, refer to the codebase and documentation provided in the project repository.
 
+Remember to replace <repository-url> with the actual URL of your project's Git repository. This documentation provides a general framework, and you should adapt it to the specific needs and configurations of your HIS application.
 
 
 
