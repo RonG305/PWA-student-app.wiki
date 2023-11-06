@@ -86,5 +86,10 @@ Open your computer Terminal(Command Line) and type this code
   }
 }
 
+
+3. ### Now type on the terminal ```( npm run dev ) to run react server
+![Screenshot from 2023-11-06 14-51-15](https://github.com/RonG305/PWA-student-app/assets/106582548/4f13e630-2e6c-466e-8ec2-adb117023650)
+
+
     
 
